@@ -1,12 +1,8 @@
-# Beating a dead horse
-
-> The subjects I'm addressing have been explored by many - and rejected by others.
-
-I believe the reason for the divide is `Google Results Roulette` & developers blindly trusting results. 
-Bad/outdated examples lead to broad suspicions of terms like: `modular JS`, `composable JS` or `functional JS`. 
-
 #### My goal is to explore and research better language patterns in JavaScript. 
 
+> The subjects I'm addressing have been explored by many - and rejected by others. 
+I believe the reason for the divide is `Google Results Roulette` & developers blindly trusting results. 
+Bad/outdated examples lead to broad suspicions of terms like: `modular JS`, `composable JS` or `functional JS`. 
 
 Let me confess, I'm guilty of writing the same anti-patterns I'm criticizing, as I'm sure many JS developers are as well. Nothing I've laid out is meant to be personal or even directed at the original authors. To me, this is like doing a code review - except I hope to illustrate more of my reasoning & critical thinking process around these patterns. Hopefully you will be able to spot the warning signs of bad Promises. 
 
