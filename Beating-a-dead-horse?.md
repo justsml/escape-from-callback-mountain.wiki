@@ -4,7 +4,9 @@
 I believe the reason for the divide is `Google Results Roulette` & developers blindly trusting results. 
 Bad/outdated examples lead to broad suspicions of terms like: `modular JS`, `composable JS` or `functional JS`. 
 
-Let me confess, I'm guilty of writing the same anti-patterns I'm criticizing, as I'm sure many JS developers are as well. Nothing I've laid out is meant to be personal or even directed at the original authors. To me, this is like doing a code review - except I hope to illustrate more of my reasoning & critical thinking process around these patterns. Hopefully you will be able to spot the warning signs of bad Promises. 
+Let me confess, I'm guilty of writing the same anti-patterns I'm criticizing below, as I'm sure many JS developers are as well. Nothing I've laid out is meant to be personal or even directed at the original authors. I'm merely doing a code review on common patterns - I hope to pass along understanding of my priorities & critical thinking processes when finding these patterns. 
+
+> Hopefully you will be able to spot the warning signs of bad Promises. 
 
 One more thing, I'm sure my work has bugs or quality issues - you can [file an issue here](https://github.com/justsml/escape-from-callback-mountain/issues/new) 
 
@@ -34,13 +36,13 @@ The Q library is one of the most used & oldest which was associated with "Promis
 I say "associated with 'Promises'" since I feel Q is really about the `deferred` pattern. 
 It may resemble Promises, but I say it ain't. It has far too large a surface area for all the wrong reasons. Also the naming convention inconsistently abbreviates names, making it harder to memorize the interface.
 
-Bottom line: the `deferred` pattern is a painful anti-pattern - it improves virtually nothing over the typical callback approach.
+Bottom line: the `deferred` pattern is a painful anti-pattern - it improves virtually nothing over the typical callback approach. 
 
 ![q first example](https://cloud.githubusercontent.com/assets/397632/25921328/3dd1bbf2-3592-11e7-91db-ec90f7044f9d.png)
 
 ![q xmlHTTP deferred anti-pattern](https://cloud.githubusercontent.com/assets/397632/25920616/c7d807fa-358f-11e7-98c7-d77781672656.png)
 
-
 ----------------
 
 
+Feel free to send PRs or create an issue.
