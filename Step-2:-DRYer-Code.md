@@ -26,7 +26,7 @@ This approach can be maddening at first - I often used to run into 2 issues: no 
 * Using Bluebird solves many wrong/incorrect stacktrace issues.
 * These issues: 'silent exit with or w/o error' or 'empty return value' or hanging `.then()` have 2-3 general causes:
   * 95% of the time: Failed to `return` from function.
-  * 4% of the time it's a complicated hierarchy - say +3 Promise chains deep. This will resemble `callback hell`. Don't do this - either break apart the 3 Promise chains, or flatten it out. A good Promise nesting rule-of-thumb: only create a new Promise 'chain' when inside a [collection method](http://bluebirdjs.com/docs/api/promise.map.html) callback (for e.g. Bluebird's .map, or .mapSeries).
+  * 4% of the time it's a complicated hierarchy - say +3 Promise chains deep. This will resemble `callback hell`. Don't do this - either break apart the 3 Promise chains, or flatten it out into 1 promise declaration. A good Promise nesting rule-of-thumb: only create a new Promise 'chain' when inside a [collection method](http://bluebirdjs.com/docs/api/promise.map.html) callback (for e.g. Bluebird's .map, or .mapSeries).
   * 1% it is a bug in calling `Promise.reject(new Error)` **requires valid Error instance**. Avoid `throw`ing errors - while bluebird is pretty awesome at handling this, it's too easy to `throw` from a different async context. The result can be a meaningless stack traces. Enable LongStackTraces to get some hint as to where it went haywire, or promisify the async code you're likely calling & plug it into your Promise chain.
 
 #### Make sure to read the [install guide for Bluebird](http://bluebirdjs.com/docs/install.html) - look for long stack trace support.
