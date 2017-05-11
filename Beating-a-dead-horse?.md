@@ -4,11 +4,11 @@
 I believe the reason for the divide is `Google Results Roulette` & developers blindly trusting results. 
 Bad/outdated examples lead to broad suspicions of terms like: `modular JS`, `composable JS` or `functional JS`. 
 
-Let me confess, I'm guilty of writing the same anti-patterns I'm criticizing below, as I'm sure many JS developers are as well. Nothing I've laid out is meant to be personal or even directed at the original authors. I'm merely doing a code review on common patterns - I hope to pass along understanding of my priorities & critical thinking processes when finding these patterns. 
+Let me confess, I'm guilty of writing the same anti-patterns I'm criticizing below, as I'm sure many JS developers are as well. Nothing I've laid out is meant to be personal or even directed at the original authors. I'm merely doing a code review on common patterns - I hope to pass along an understanding of my priorities & critical thinking processes.
 
-> Hopefully you will be able to spot the warning signs of bad Promises. 
+> Hopefully you will be able to spot the warning signs of bad Promises after groking this project.
 
-One more thing, I'm sure my work has bugs or quality issues - you can [file an issue here](https://github.com/justsml/escape-from-callback-mountain/issues/new) 
+One more thing, my work likely has bugs or quality issues - please [file an issue here](https://github.com/justsml/escape-from-callback-mountain/issues/new) - much appreciated!
 
 --------------------------
 ### CallbackHell.com
