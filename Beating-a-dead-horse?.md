@@ -35,9 +35,10 @@ This is a pretty solid article. I only have 1 concern:
 ### Q Library
 > **CREDIT:** https://github.com/kriskowal/q
 
-The Q library is one of the most used & oldest which was associated with "Promises." Hence it suffers from aging examples and it's need to maintain backwards compatibility.
-I say "associated with 'Promises'" since I feel Q is really about the `deferred` pattern. 
-It may resemble Promises, but I say it ain't. It has far too large a surface area for all the wrong reasons. Also the naming convention inconsistently abbreviates names, making it harder to memorize the interface.
+The Q library is one of the most used & oldest to be associated with "Promises." Hence it suffers from aging examples and it's need to maintain backwards compatibility.
+**I say "associated with 'Promises'" since I feel Q is really about the `deferred` pattern.**
+
+It may resemble Promises, however I insist it ain't. It has far too large a surface area for all the wrong reasons. Also the naming convention inconsistently abbreviates names, making it harder to memorize the interface. Methods like `when` and `done` are not necessary.
 
 Bottom line: the `deferred` pattern is a painful anti-pattern - it improves virtually nothing over the typical callback approach. 
 
