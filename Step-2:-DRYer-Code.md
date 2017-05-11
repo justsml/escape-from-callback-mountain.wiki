@@ -31,7 +31,7 @@ This approach can be maddening at first - I often used to run into 2 issues: no 
 
 #### Make sure to read the [install guide for Bluebird](http://bluebirdjs.com/docs/install.html) - look for long stack trace support.
 
-#### [View Diff of PR #3](https://github.com/justsml/escape-from-callback-mountain/pull/3/files?diff=split&w=1)
+#### [View Diff of PR](https://github.com/justsml/escape-from-callback-mountain/pull/3/files?diff=split&w=1)
 #### Preview of Diff:
 ![image](https://cloud.githubusercontent.com/assets/397632/25925515/4960251c-35a6-11e7-94a9-babe67a05c84.png)
 
