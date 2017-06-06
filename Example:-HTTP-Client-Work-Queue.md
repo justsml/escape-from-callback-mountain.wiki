@@ -12,6 +12,6 @@
 ![Multi threaded nodejs task queue flowchart](http://www.danlevy.net/images/multiplex-http-diagram.svg)
 
 ## Source
-[Current Source](https://github.com/justsml/escape-from-callback-mountain/blob/master/examples/http-client-work-queue/index.js)
+[Current Source](https://github.com/justsml/escape-from-callback-mountain/tree/master/examples/distributed-http-task-queue)
 
 ## Summary
