@@ -6,9 +6,9 @@
 1. Replace all occurrences of `callback(...)` with either a `return Promise.reject(err)` for errors, or anything else for success (Promises and values are handled the same).
 1. Ensure every function uses `return` at least once.
 1. Remember you can start a Promise-chain with literals or variables using `Promise.resolve(user)`.
-1. If you don't have a 'starting' value/parameter you can always `.resolve()` w/o params. Like so: `() => Promise.resolve().then(lookupGps)` - though you could probably `() => lookupGps`.
+1. If you don't have a 'starting' value/parameter you can always `.resolve()` w/o params. Like so: `() => Promise.resolve().then(lookupGps)`.
 
-This may look like a lot of change for a single PR, however all these steps are required before your code will likely run.
+This may look like a lot of change for a single PR, however all these steps are required before your code improves substantially.
 
 The first few times you go through this process it'll seem fraught with peril. With a bit of practice, it actually becomes a very speedy process. I used to take 3+ hours converting a 500-line file. Now the same size task takes about 15-30 minutes. _See Common Issues section below._
 
