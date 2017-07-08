@@ -16,13 +16,12 @@ Here's how I might [refactor one of those code samples](https://gist.github.com/
 
 ![image](https://user-images.githubusercontent.com/397632/27981270-1fc3bd44-6347-11e7-874f-2e466d6f6760.png)
 
+Also, this kind of anti-promise "debugging sucks" rhetoric is getting old:
+![image](https://user-images.githubusercontent.com/397632/27981796-35e149fe-634f-11e7-8389-aad98d1f814a.png)
 
 ## Essentially, `async/await` is a step backwards for JS & it's current patterns.
 
-Simple examples are merely distracting, the Async/Await feature itself is too flexible, allowing poorly thought-out spaghetti code. 
+Simple examples don't prove any patterns' superiority, and currently the Async/Await feature itself is too flexible. The emerging patterns are poorly thought-out, and feel like a step backwards toward synchronous & imperative code. This results in less parallelizable code - abandoning much of the advantage of modern JavaScript.
 
-
-Perhaps more sinister, the initial version may seem great - even if only running single-threaded. 
-Inevitably as time passes, features are added and before long you have a mess. ("Let's add a permissions check, stick it before `profile.update()`; add a special logging call there too..." - please just stop smashing crap together & committing.)
-
-
+Perhaps most annoying, the initial version may seem great - even if only single-threaded. Maybe it's even simple to read.
+Inevitably as time passes, features are added, and before long you have a mess. (See scope creep: Let's add a permissions check, stick it before `profile.update()`; add a logging call there too... - please just stop smashing random code together & committing.)
