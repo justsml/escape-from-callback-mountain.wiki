@@ -1,5 +1,8 @@
 ## Lions, tigers and bears!
 
+> If you have already read [this projects' README](https://github.com/justsml/escape-from-callback-mountain) you may think I'm a shill for the Promises lobby. I insist I'm not. Promises are **only great** when used as a **function-chaining tool**. Otherwise you end up entangling your logical steps. Avoid this by following the guidelines I lay out in this article: [4 interchangeable techniques for function chaining](http://www.danlevy.net/2017/03/10/functional-javascript-composition/).
+
+
 I have seen what feels like 1,000 articles on how Async/Await killed Promises, "victory!" Right?
 
 Not so fast.
