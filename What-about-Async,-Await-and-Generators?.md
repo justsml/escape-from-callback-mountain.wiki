@@ -24,7 +24,19 @@ Also, this kind of anti-promise "debugging sucks" rhetoric is getting old:
 
 ## Essentially, `async/await` is a step backwards for JS & it's current patterns.
 
-Simple examples don't prove any patterns' superiority, and currently the Async/Await feature itself is too flexible. The emerging patterns are poorly thought-out, and feel like a step backwards toward synchronous & imperative code. This results in less parallelizable code - abandoning much of the advantage of modern JavaScript.
+Simple examples don't prove any patterns' superiority, however currently the Async/Await feature itself is hampered by requiring `.then()` syntax **when outside an `async function`.**  It requires extra keywords to create a different kind of `function` for async vs. sync. 
 
-Perhaps most annoying, the initial version may seem great - even if only single-threaded. Maybe it's even simple to read.
-Inevitably as time passes, features are added, and before long you have a mess. (See scope creep: Let's add a permissions check, stick it before `profile.update()`; add a logging call there too... - please just stop smashing random code together & committing.)
+My approach combines everything you love from `Array.prototype`, `.map`, `.filter`, `.find`, etc. with an identical interface for sync & async: `.then()`. By "My approach" I mean BluebirdJS ;) 
+
+Where Promises are Functional in nature, `async`/`await` is more imperative and tends to be less chain-able. 
+This results in less parallelizable code - abandoning much of the advantage of modern JavaScript.
+ 
+Perhaps most annoying about `async/await` and `generators` is the initial version may seem great. (Simple 'straw-man' examples are the bread & butter of blogs.) 
+Maybe it's even "simple" to read (ahem, warning: your code always looks simple to you).
+
+Inevitably the imperative code encouraged by `async`, `await` and generators results in a soup of ad hoc logic and `await`'ed values. If you ask 10 developers to solve a problem this way and you'll get 10 different patterns. 
+
+#### Functional JS produces strikingly similar results between developers
+
+
+
