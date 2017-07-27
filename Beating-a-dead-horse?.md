@@ -1,12 +1,20 @@
 #### My goal is to explore and research better language patterns in JavaScript. 
 
-> The subjects I'm addressing have been explored by many - and rejected by others. 
-I believe the reason for the divide is `Google Results Roulette` & developers blindly trusting results. 
-Bad/outdated examples lead to broad suspicions of terms like: `modular JS`, `composable JS` or `functional JS`. 
+Google's search algorithm is holding Promises back. Let me explain the situation.
 
-Let me start with a confession: I'm guilty of writing the same anti-patterns I criticize below, as I'm sure many JS developers are as well. Nothing I've laid out is meant to be personal or even directed at the original authors. I'm merely doing a code review on common patterns - I hope to pass along an understanding of my priorities & critical thinking processes.
+Since being brought into the JS world (popularly with jQuery, et al.) `Promises` and it's overused sibling `Deferred` suffered from having a number of incompatible and competing APIs. 
 
-> Hopefully you will be able to spot the warning signs of bad Promises after groking this project.
+Many developers' only experience with "Promishes" was with libraries like **`jQuery.ajax`, `dojo.deferred`, and the dreaded `Q` library.** They are either plain **broken**, or feature **incompatible Promise/A+** behavior (not ideal for Functional JS Method Chaining.)
+
+#### I cannot repeat it enough: `Promises(2010) !== Promises(2017)`. 
+
+> If I sound frustrated, it's only with search results' **bias for 7-10 year-old articles and tools**. This causes new devs to find & learn those bad patterns, and then they blog 'fresh' articles on it. This makes it seem like there's consensus - in the wrong direction.
+
+**It's like a #FakeNews feedback loop, but for shite code.** Probably still the Russians somehow...
+
+> I fully appreciate that we wouldn't be where we are without the early work of those libraries/authors. Anyway, I'm guilty of writing the same anti-patterns I criticize below, as I'm sure many JS developers are as well. **Nothing I've laid out is personal or even directed at the original authors.** I'm merely attempting a loose code review, and I hope to pass along an understanding of my priorities, red flags, & critical thinking.
+
+##### "Promishe" Issues (and how to identify them)
 
 1. [CallbackHell.com](#callbackhellcom)
 1. [StrongLoop](#strongloop)
