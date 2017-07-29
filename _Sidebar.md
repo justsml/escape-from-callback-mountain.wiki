@@ -15,5 +15,5 @@
 1. [**HTTP Client Work Queue**](https://github.com/justsml/escape-from-callback-mountain/wiki/Example:-HTTP-Client-Work-Queue)
     - ![](http://www.danlevy.net/images/multiplex-http-diagram.svg)
 1. [**Typed Errors**](https://github.com/justsml/escape-from-callback-mountain/blob/master/examples/typed-errors/auth.js#L18-L33)
-1. _More coming soon_
+1. [**S3 File API w/ Express Middleware & Class wrapper**](https://github.com/justsml/escape-from-callback-mountain/tree/master/examples/functional-s3-block-store)
 
