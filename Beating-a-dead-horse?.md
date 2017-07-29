@@ -1,4 +1,4 @@
-> My goal is to explore and research better language [Functional Programming (wikipedia)](https://en.wikipedia.org/wiki/Functional_programming) patterns in JavaScript. 
+> My goal is to explore and research better [Functional Programming (wikipedia)](https://en.wikipedia.org/wiki/Functional_programming) patterns in JavaScript. 
 
 #### Screenshots below illustrate the most [common "Promise" anti-patterns](#code-reviews)
 
