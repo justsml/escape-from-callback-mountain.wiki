@@ -1,8 +1,9 @@
 ## Meets requirements/goals?
 - [ ] Reads like a story
 - [ ] No ad hoc logic (`if`'s tangled up with function calls inside other functions)
-- [ ] Same interface for synchronous & asynchronous code
+- [ ] Uniform pattern/interface for synchronous vs. asynchronous code
 - [ ] Consistent async pattern (related to above)
+- [x] Uniform Module/Function Interface (Monadic?)
 - [x] Flat & Highly Modular
 - [x] Function [Complexity score](https://dzone.com/articles/measuring-code-complexity) less than 9 (w/ 1-2 exceptions)
 - [ ] [Entangled Code Paths](#entangled-code-paths) (related to previous)
