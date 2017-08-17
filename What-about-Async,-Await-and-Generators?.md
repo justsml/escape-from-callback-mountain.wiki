@@ -32,8 +32,21 @@ Here's how I might [refactor one of those straw-code samples](https://gist.githu
 
 ![image](https://user-images.githubusercontent.com/397632/27981270-1fc3bd44-6347-11e7-874f-2e466d6f6760.png)
 
-Also, this kind of anti-promise "debugging sucks" rhetoric is getting old:
+##### Also, this kind of anti-promise "debugging sucks" rhetoric is getting old:
 ![image](https://user-images.githubusercontent.com/397632/27981796-35e149fe-634f-11e7-8389-aad98d1f814a.png)
 
 ## Essentially, `async/await` is a step backwards for JS & it's current patterns.
+
+--------------
+#### Alternate Examples
+
+* [Callbacks](/justsml/escape-from-callback-mountain/blob/master/src/auth.callbacks.js)
+* [Async/Await](/justsml/escape-from-callback-mountain/blob/master/src/auth.async.js)
+* [Async/Await + FP](/justsml/escape-from-callback-mountain/blob/master/src/auth.fp.await.js)
+* [Functional Promises/Functional River](/justsml/escape-from-callback-mountain/blob/master/src/auth.fp.js)
+
+#### Comparison of Techniques
+![comparison-of-techniques](https://user-images.githubusercontent.com/397632/29390689-341b159e-82af-11e7-9ae5-40ed7393a4d3.png)
+
+--------------
 
