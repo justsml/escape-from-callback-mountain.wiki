@@ -1,26 +1,30 @@
-> My goal is to explore and research better [Functional Programming (wikipedia)](https://en.wikipedia.org/wiki/Functional_programming) patterns in JavaScript. 
-
-#### Screenshots below illustrate the most [common "Promise" anti-patterns](#code-reviews)
+# Another Promises Article?!?!? &*@$#%$#!!!
 
 ## PREFACE
 
-Google's search algorithm is holding Promises back. Let me explain the situation.
+Promises had a rough early start, and combined with Google's results bias to favor ancient articles (5+ years old), you may get the impression nothing has changed. 
+Perhaps you are skeptical of Bluebird since Promises are basically native now. Or maybe you are still a native Promises holdout, I understand. 
 
-Since being brought into the JS world (popularly with Q, jQuery, et al.) `Promises` and it's overused sibling `Deferred` suffered from having a number of incompatible and competing APIs. 
+Really, I was a hater: for a while my only experience with "Promishes" was with **`jQuery.ajax`, `dojo.deferred`, and the dreaded `Q` library.** 
 
-If your only experience with "Promishes" was with **`jQuery.ajax`, `dojo.deferred`, or the dreaded `Q` library.** Delete what you think you know. They are either just plain **broken**, or feature **incompatible Promise/A+** behavior (not ideal for Functional JS Method Chaining...)
+> I once worked on a codebase littered with astoundingly awful uses of Promise patterns. 
+>
+> Example:
+> `while(!globals.bar) { when(getBar()).then((bar) => globals.bar = bar) }`
+>
+> Often 500+ line methods would 'block' execution until a `.then()` could set a global variable. `setInterval` was sometimes in the mix, other times they threw errors. 
+They didn't believe me when I warned many of their issues were from errors silently being eaten by `setInterval`. [Wrote a 5 line proof on the spot for the "sr." coders: Complete. total. silence.] 
+> They were so convinced their issues were caused by promises, they didn't hesitate to make their problems 100x worse by hacking around Promises.
 
-Years ago, I completely despised Promises. Thought they were an "unnatural" somehow. After much hand-wringing about `async`/`await`'s lack of availability, I learned about BluebirdJS's version of Promises. It literally fixed every problem I was having **after I spent 10 minutes with their docs**. I now deeply appreciate how versatile, readable, & scalable (modern) Promises can be.
+Years ago, I completely despised Promises. Thought they were an "unnatural" somehow. After much hand-wringing about `async`/`await`'s lack of availability, I learned about BluebirdJS's version of Promises. It literally fixed every problem I was having **after I spent 10 minutes with their docs**. I'm still beginning to appreciate how versatile, readable, & scalable (modern) Promises can be.
 
-I have to remind myself:
-#### `Promises(2010) !== Promises(2017)`. 
+## Code Review of Popular Search Results
 
-The following is a code review of (mostly) old articles. To be clear, **nothing I've laid out is personal or even directed at the original authors.** 
-This is meant to help JavaScript developers better identify flaws in Promise-based code. Trust me, you'll find weaknesses.
-
-##### "Promish" Issues (and how to identify them)
+The following notes are a rough code review of (mostly) old articles. Let me be clear, **nothing I've laid out is personal or even directed at the original authors.**  
+This is meant to help JavaScript developers identify flaws in their own Promise-based code. 
 
 ### Code Reviews
+#### 4 Sites Currently
 
 1. [CallbackHell.com](#callbackhellcom)
 1. [StrongLoop](#strongloop)
@@ -52,9 +56,9 @@ This is a pretty solid article. I only have 1 concern:
 The Q library is one of the most used & oldest to be associated with "Promises." Hence it suffers from aging examples and it's need to maintain backwards compatibility.
 **I say "associated with 'Promises'" since I feel Q is really about the `deferred` pattern.**
 
-It may resemble Promises, however I insist it ain't. It has far too large a surface area for all the wrong reasons. Also the naming convention inconsistently abbreviates names, making it harder to memorize the interface. Methods like `when` and `done` are not necessary.
+It may resemble Promises, however **I insist it ain't.** It has far too large a surface area for all the wrong reasons. Also the naming convention inconsistently abbreviates names, making it harder to memorize the interface. Methods like `when` and `done` are simply unnecessary.
 
-Bottom line: the `deferred` pattern is a painful anti-pattern - it improves virtually nothing over the typical callback approach. 
+##### Bottom line: the `deferred` pattern is a painful anti-pattern - it improves virtually nothing over the typical callback approach. 
 
 ![q first example](https://cloud.githubusercontent.com/assets/397632/25921328/3dd1bbf2-3592-11e7-91db-ec90f7044f9d.png)
 
@@ -62,13 +66,6 @@ Bottom line: the `deferred` pattern is a painful anti-pattern - it improves virt
 
 ----------------
 
-
-One more thing, my work likely has bugs or quality issues - please [file an issue here](https://github.com/justsml/escape-from-callback-mountain/issues/new) - always appreciated!
-
+Find bugs or quality issues - please [file an issue here](https://github.com/justsml/escape-from-callback-mountain/issues/new) - always appreciated!
 
 > I know we wouldn't be where we are without the early work of those libraries/authors. I came upon these anti-patterns by writing my fair share of them 😞, as I'm sure many other JS developers have as well. 
-
-
-> If I sound frustrated, it's only with search results' **bias for 7-10 year-old articles and tools**. This causes new devs to find & learn those bad patterns, and then they blog 'fresh' articles on it. This makes it seem like there's consensus - in the wrong direction.
-
-**It's like a #FakeNews feedback loop, but for shite code.** Probably still the Russians somehow...
