@@ -1,5 +1,7 @@
 ## [Home/README](https://github.com/justsml/escape-from-callback-mountain/)
 
+## *[Rules of the Promised Land](https://github.com/justsml/escape-from-callback-mountain/wiki/Rules-of-the-Promised-Land)*
+
 ## [Wiki Main](https://github.com/justsml/escape-from-callback-mountain/wiki)
 
 * Steps
